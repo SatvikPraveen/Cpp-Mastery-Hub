@@ -95,6 +95,27 @@
     "minimatch@^9": "^11.0.10",
     "engine.io-client": {
       "ws": "^8.23.0"
+    },
+    "@jest/reporters": {
+      "glob": "^14.0.6"
+    },
+    "jest-config": {
+      "glob": "^14.0.6"
+    },
+    "jest-runtime": {
+      "glob": "^14.0.6"
+    },
+    "test-exclude": {
+      "glob": "^14.0.6",
+      "minimatch": "^11.0.8"
+    },
+    "rimraf@5": {
+      "glob": "^14.0.6"
+    },
+    "eslint": {
+      "file-entry-cache": {
+        "flat-cache": "^4.0.1"
+      }
     }
   },
   "lint-staged": {
