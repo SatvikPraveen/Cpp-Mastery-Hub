@@ -92,7 +92,7 @@
     "@istanbuljs/load-nyc-config": {
       "js-yaml": "^4.1.0"
     },
-    "minimatch@^9": "^11.0.1",
+    "minimatch@^9": "^11.0.10",
     "engine.io-client": {
       "ws": "^8.23.0"
     }
