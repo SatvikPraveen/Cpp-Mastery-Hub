@@ -32,7 +32,7 @@
   },
   "dependencies": {
     "@monaco-editor/loader": "^1.7.0",
-    "axios": "^1.21.1",
+    "axios": "^1.23.0",
     "clsx": "^2.0.0",
     "date-fns": "^2.30.0",
     "framer-motion": "^10.16.4",
