@@ -201,3 +201,7 @@ cite it using [CITATION.cff](CITATION.cff) (GitHub's *Cite this repository* butt
 ## License
 
 [MIT](LICENSE) © 2025–2026 Satvik Praveen
+
+---
+
+If this was useful, a star helps others find it.
