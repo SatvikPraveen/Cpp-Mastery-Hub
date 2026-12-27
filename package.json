@@ -86,7 +86,7 @@
     "@commitlint/config-conventional": "^18.4.4"
   },
   "overrides": {
-    "postcss": "^8.5.28",
+    "postcss": "^8.5.35",
     "dompurify": "^3.5.0",
     "postcss-selector-parser": "^7.1.8",
     "@istanbuljs/load-nyc-config": {
